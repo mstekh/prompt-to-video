@@ -75,3 +75,5 @@ flowchart LR
 
 ## Ліцензія
 Код і документація — MIT ([LICENSE](LICENSE)). Моделі, ваги й сервіси мають власні умови: [docs/08-licensing.md](docs/08-licensing.md).
+
+Швидке розгортання на іншому ПК: див. [DEPLOY.md](DEPLOY.md).
